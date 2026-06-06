@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Камеры наблюдения — Дело №17-П</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="wrapper">
+    <header class="topbar">
+      <div class="brand">Дело №17-П</div>
+      <nav class="nav">
+        <a href="index.html">Обложка</a>
+        <a href="scene.html">Место</a>
+        <a href="evidence.html">Улики</a>
+        <a href="phone.html">Телефон</a>
+        <a href="suspects.html">Подозреваемые</a>
+        <a href="finale.html">Финал</a>
+      </nav>
+    </header>
+
+    <h1 class="page-title">Камеры наблюдения</h1>
+    <p class="page-subtitle">Положи свои MP4-файлы в папку <b>video</b>. Если видео называются иначе, поменяй путь в этом файле.</p>
+
+    <section class="grid grid-2">
+      <article class="panel video-card">
+        <h2>Камера 01 — подъезд</h2>
+        <video controls preload="metadata" poster="images/crime_scene.png">
+          <source src="video/camera_01.mp4" type="video/mp4">
+        </video>
+        <p class="notice">Таймкод: 23:47. Ищи тень второго человека.</p>
+        <button class="btn" onclick="markCameraWatched('1')">Отметить просмотр</button>
+        <p id="cameraNotice1" class="notice"></p>
+      </article>
+
+      <article class="panel video-card">
+        <h2>Камера 02 — чёрный вход</h2>
+        <video controls preload="metadata" poster="images/clues/note.png">
+          <source src="video/camera_02.mp4" type="video/mp4">
+        </video>
+        <p class="notice">Таймкод: 00:11. Важная деталь почти не видна.</p>
+        <button class="btn" onclick="markCameraWatched('2')">Отметить просмотр</button>
+        <p id="cameraNotice2" class="notice"></p>
+      </article>
+
+      <article class="panel video-card">
+        <h2>Камера 03 — парковка</h2>
+        <video controls preload="metadata" poster="images/clues/sd_card.png">
+          <source src="video/camera_03.mp4" type="video/mp4">
+        </video>
+        <p class="notice">Таймкод: 00:23. Машина появляется на короткое время.</p>
+        <button class="btn" onclick="markCameraWatched('3')">Отметить просмотр</button>
+        <p id="cameraNotice3" class="notice"></p>
+      </article>
+
+      <article class="panel video-card">
+        <h2>Камера 04 — кафе «Север»</h2>
+        <video controls preload="metadata" poster="images/clues/receipt.png">
+          <source src="video/camera_04.mp4" type="video/mp4">
+        </video>
+        <p class="notice">Таймкод: 21:47. Проверь, кто вышел после Полины.</p>
+        <button class="btn" onclick="markCameraWatched('4')">Отметить просмотр</button>
+        <p id="cameraNotice4" class="notice"></p>
+      </article>
+    </section>
+
+    <div class="footer-actions">
+      <a class="btn" href="evidence.html">Вернуться к уликам</a>
+      <a class="btn btn-primary" href="suspects.html">Открыть подозреваемых</a>
+    </div>
+  </div>
+  <script src="js/game.js"></script>
+</body>
+</html>

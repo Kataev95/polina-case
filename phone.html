@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Телефон Полины — Дело №17-П</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="wrapper">
+    <header class="topbar">
+      <div class="brand">Дело №17-П</div>
+      <nav class="nav">
+        <a href="index.html">Обложка</a>
+        <a href="scene.html">Место</a>
+        <a href="evidence.html">Улики</a>
+        <a href="cctv.html">Камеры</a>
+        <a href="suspects.html">Подозреваемые</a>
+        <a href="finale.html">Финал</a>
+      </nav>
+    </header>
+
+    <h1 class="page-title">Телефон Полины</h1>
+    <p class="page-subtitle">Телефон открывается кодом с найденной записки. После разблокировки игрок увидит восстановленные переписки.</p>
+
+    <section id="phoneLock" class="lock-box">
+      <h2>Устройство заблокировано</h2>
+      <p class="notice">Введите четырёхзначный код. Подсказка находится среди улик на месте преступления.</p>
+      <input id="phoneCode" type="text" maxlength="4" placeholder="Код">
+      <button class="btn btn-primary" onclick="unlockPhone()">Разблокировать</button>
+      <p id="phoneNotice" class="notice"></p>
+    </section>
+
+    <section id="phoneContent" class="hidden">
+      <div class="chat-phone">
+        <div class="phone-head">
+          <strong id="chatTitle">Восстановленные сообщения</strong>
+          <span>Последняя активность: 23:56</span>
+        </div>
+        <div class="chat-tabs">
+          <button data-chat="lera" class="active" onclick="renderChat('lera')">Лера</button>
+          <button data-chat="artem" onclick="renderChat('artem')">Артём</button>
+          <button data-chat="max" onclick="renderChat('max')">Макс</button>
+          <button data-chat="sever" onclick="renderChat('sever')">Север</button>
+          <button data-chat="group" onclick="renderChat('group')">Чат</button>
+          <button data-chat="final" onclick="renderChat('final')">Финал</button>
+        </div>
+        <div id="messages" class="messages"></div>
+      </div>
+    </section>
+
+    <div class="footer-actions">
+      <a class="btn" href="scene.html">Вернуться на место</a>
+      <a class="btn btn-primary" href="suspects.html">Сравнить с подозреваемыми</a>
+    </div>
+  </div>
+  <script src="js/game.js"></script>
+</body>
+</html>

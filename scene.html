@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Место преступления — Дело №17-П</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="wrapper">
+    <header class="topbar">
+      <div class="brand">Дело №17-П</div>
+      <nav class="nav">
+        <a href="index.html">Обложка</a>
+        <a href="evidence.html">Улики</a>
+        <a href="cctv.html">Камеры</a>
+        <a href="phone.html">Телефон</a>
+        <a href="suspects.html">Подозреваемые</a>
+        <a href="finale.html">Финал</a>
+      </nav>
+    </header>
+
+    <h1 class="page-title">Место преступления</h1>
+    <p class="page-subtitle">Нажимай на отмеченные зоны. Каждая найденная улика сохранится в разделе «Улики» на этом устройстве.</p>
+
+    <section class="scene-wrap">
+      <img src="images/crime_scene.png" alt="Место преступления во дворе">
+      <button class="hotspot" style="left: 25%; top: 77%;" onclick="openClue('phone')" title="Разбитый телефон"></button>
+      <button class="hotspot" style="left: 67%; top: 69%;" onclick="openClue('note')" title="Записка"></button>
+      <button class="hotspot" style="left: 57%; top: 50%;" onclick="openClue('footprint')" title="След обуви"></button>
+      <button class="hotspot" style="left: 72%; top: 83%;" onclick="openClue('ring')" title="Кольцо"></button>
+      <button class="hotspot" style="left: 44%; top: 62%;" onclick="openClue('timeline')" title="Таймлайн"></button>
+    </section>
+
+    <div class="footer-actions">
+      <a class="btn" href="evidence.html">Открыть найденные улики</a>
+      <a class="btn btn-primary" href="phone.html">Перейти к телефону</a>
+    </div>
+  </div>
+
+  <div id="clueModal" class="clue-modal" onclick="closeClue()">
+    <div class="clue-card" onclick="event.stopPropagation()">
+      <img id="clueImage" src="" alt="Улика">
+      <div class="clue-card-body">
+        <h2 id="clueTitle"></h2>
+        <p id="clueText"></p>
+        <p class="notice" id="clueHint"></p>
+        <button class="btn btn-primary" onclick="closeClue()">Закрыть</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/game.js"></script>
+</body>
+</html>

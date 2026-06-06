@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Финал — Дело №17-П</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="wrapper">
+    <header class="topbar">
+      <div class="brand">Дело №17-П</div>
+      <nav class="nav">
+        <a href="index.html">Обложка</a>
+        <a href="scene.html">Место</a>
+        <a href="evidence.html">Улики</a>
+        <a href="cctv.html">Камеры</a>
+        <a href="phone.html">Телефон</a>
+        <a href="suspects.html">Подозреваемые</a>
+      </nav>
+    </header>
+
+    <h1 class="page-title">Финальное обвинение</h1>
+    <p class="page-subtitle">Перед выбором проверь три вещи: кто имел доступ к архиву, кто назначил встречу у чёрного входа, чья версия ломается из-за камер.</p>
+
+    <section class="grid grid-2">
+      <div class="panel">
+        <h2>Кого обвиняет следственная группа?</h2>
+        <p class="notice">Нажми на имя. Если версия неверная, страница объяснит противоречие.</p>
+        <div class="grid">
+          <button class="btn" onclick="checkFinalAnswer('artem')">Артём Волков</button>
+          <button class="btn" onclick="checkFinalAnswer('lera')">Лера Миронова</button>
+          <button class="btn btn-primary" onclick="checkFinalAnswer('max')">Макс Королёв</button>
+          <button class="btn" onclick="checkFinalAnswer('danil')">Данил Громов</button>
+          <button class="btn" onclick="checkFinalAnswer('sever')">Неизвестный «Север»</button>
+        </div>
+      </div>
+
+      <div class="paper panel">
+        <h2>Реконструкция</h2>
+        <p><b>21:47.</b> Полина выходит из кафе «Север».</p>
+        <p><b>23:12.</b> Встреча у чёрного входа.</p>
+        <p><b>23:47.</b> Последнее подтверждённое местоположение.</p>
+        <p><b>23:56.</b> Телефон теряет сигнал.</p>
+        <p><b>Главная связка:</b> архив → удалённые сообщения → чёрный вход → камера.</p>
+      </div>
+    </section>
+
+    <div id="finalResult" style="margin-top: 22px;"></div>
+
+    <div class="footer-actions">
+      <a class="btn" href="suspects.html">Вернуться к подозреваемым</a>
+      <button class="btn" onclick="resetProgress()">Начать заново</button>
+    </div>
+  </div>
+  <script src="js/game.js"></script>
+</body>
+</html>
